@@ -29,7 +29,7 @@ describe('admin login', () => {
 
     expect(await screen.findByText('Admin dashboard')).toBeInTheDocument()
     expect(useAuthStore.getState().admin?.email).toBe('admin@example.com')
-    expect(useAuthStore.getState().admin?.name).toBe('Arvi ADMIN')
+    expect(useAuthStore.getState().admin?.name).toBe('ARVI Interactive')
   })
 
   it('provides one-click access to the development admin account', async () => {

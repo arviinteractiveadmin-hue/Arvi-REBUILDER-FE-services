@@ -9,7 +9,7 @@ import { AdminLayout } from './AdminLayout'
 describe('AdminLayout theme isolation', () => {
   beforeEach(() => {
     useAuthStore.setState({
-      admin: { id: 'admin-1', name: 'Arvi ADMIN', email: 'admin@example.com', storeId: 'store-1', roles: ['STORE_ADMIN'], permissions: ['store.read'] },
+      admin: { id: 'admin-1', name: 'ARVI Interactive', email: 'admin@example.com', storeId: 'store-1', roles: ['STORE_ADMIN'], permissions: ['store.read'] },
     })
     useConfigStore.setState({
       theme: {
@@ -37,7 +37,7 @@ describe('AdminLayout theme isolation', () => {
       </QueryClientProvider>,
     )
 
-    expect(screen.getAllByText('ARVI ADMIN').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('ARVI INTERACTIVE').length).toBeGreaterThan(0)
     const adminSurface = container.querySelector<HTMLElement>('[data-theme-scope="admin"]')
     expect(adminSurface?.style.getPropertyValue('--color-primary')).toBe('#0B0B0C')
     expect(adminSurface?.style.getPropertyValue('--color-accent')).toBe('#FF4F0A')

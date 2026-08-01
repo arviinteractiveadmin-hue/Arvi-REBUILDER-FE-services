@@ -25,7 +25,7 @@ Components reference CSS variables rather than tenant-specific literal colours.
 Six editable storefront presets are included: Timeless & Classic, Premium &
 Sophisticated, Warm Neutrals, Elegant & Refined, Modern Classic, and Minimal & Classic.
 Presets initialise the form only; every token remains independently configurable before
-publishing. The ARVI ADMIN theme is fixed separately and is not a storefront preset.
+publishing. The ARVI INTERACTIVE theme is fixed separately and is not a storefront preset.
 
 ## Navigation
 

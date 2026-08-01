@@ -13,7 +13,7 @@ storefront renderer.
 The two route trees intentionally have different theme scopes. `ThemeProvider` publishes
 tenant tokens at the document root for the storefront. `AdminLayout` and the admin login
 apply the fixed `adminThemeVariables` from `src/config/admin.ts`, so tenant colour, font,
-radius, and surface changes cannot restyle the **ARVI ADMIN** console.
+radius, and surface changes cannot restyle the **ARVI INTERACTIVE** console.
 
 ## State ownership
 

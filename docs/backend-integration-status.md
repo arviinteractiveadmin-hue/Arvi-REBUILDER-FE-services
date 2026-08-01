@@ -24,14 +24,14 @@ POST /api/v1/auth/logout
 ```
 
 It uses credentialed HTTP-only cookie sessions and sends the backend-issued CSRF token on
-mutations. Restored admin sessions map to the fixed `Arvi ADMIN` identity, so storefront theme
+mutations. Restored admin sessions map to the fixed `ARVI Interactive` identity, so storefront theme
 configuration cannot change the admin brand or theme.
 
 Environment variables:
 
 ```text
 VITE_API_MODE=remote
-VITE_API_BASE_URL=/api/v1
+VITE_API_BASE_URL=https://arvi-rebuilder-be-services.onrender.com/api/v1
 VITE_STORE_SLUG=fashion-store
 ```
 
@@ -57,7 +57,7 @@ PATCH /api/v1/admin/stores/:id
 All mutations use the shared CSRF helper and credentialed cookies. Backend field errors map to
 their matching controls; 403 and tenant-safe 404 responses have explicit states. Mock mode keeps
 the persisted local directory for offline frontend development only. Switching stores never
-changes the fixed ARVI ADMIN identity or theme.
+changes the fixed ARVI INTERACTIVE identity or theme.
 
 The process currently listening on port `3000` predates the registered admin store router and
 returns `404 Store could not be resolved` for `/api/v1/admin/stores`. Restart the backend process

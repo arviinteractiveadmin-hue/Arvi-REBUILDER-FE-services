@@ -106,7 +106,7 @@ admin.on('console', (message) => {
 })
 await admin.addInitScript(() => {
   localStorage.setItem('arvi-auth', JSON.stringify({
-    state: { admin: { id: 'admin-1', name: 'Arvi ADMIN', email: 'admin@example.com' }, customer: null },
+    state: { admin: { id: 'admin-1', name: 'ARVI Interactive', email: 'admin@example.com' }, customer: null },
     version: 2,
   }))
 })

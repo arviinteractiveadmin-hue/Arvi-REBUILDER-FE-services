@@ -42,6 +42,6 @@ describe('Route experience', () => {
       </MemoryRouter>,
     )
 
-    await waitFor(() => expect(document.title).toBe('Theme | ARVI ADMIN'))
+    await waitFor(() => expect(document.title).toBe('Theme | ARVI INTERACTIVE'))
   })
 })

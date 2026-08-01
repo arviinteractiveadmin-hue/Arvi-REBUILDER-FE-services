@@ -1,8 +1,8 @@
 import type { CSSProperties } from 'react'
 
 export const adminIdentity = {
-  name: 'Arvi ADMIN',
-  displayName: 'ARVI ADMIN',
+  name: 'ARVI Interactive',
+  displayName: 'ARVI INTERACTIVE',
   compactName: 'ARVI',
 } as const
 

@@ -35,7 +35,7 @@ npm run visual
 The default **Timeless & Classic** storefront theme uses emerald, muted gold, warm white,
 charcoal, sage, navy, terracotta, and warm-grey tokens. Admin users can switch between six
 storefront presets or edit every semantic colour under `/admin/theme`; publishing updates
-the storefront immediately. The **ARVI ADMIN** console separately uses the supplied
+the storefront immediately. The **ARVI INTERACTIVE** console separately uses the supplied
 black, vivid-orange, warm-white, bold-sans reference theme and is never restyled by
 storefront theme publishing.
 
