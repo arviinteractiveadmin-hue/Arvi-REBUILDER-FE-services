@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #0D5C4D;
+  --color-secondary: #C49A5A;
+  --color-accent: #C65D3A;
+  --color-sage: #6E7F6A;
+  --color-navy: #1E3A5F;
+  --color-terracotta: #C65D3A;
+  --color-warm-gray: #D9D4C7;
+  --color-background: #FAF8F2;
+  --color-surface: #ffffff;
+  --color-text-primary: #1F1F1F;
+  --color-text-muted: #66706B;
+  --color-border: #D9D4C7;
+  --color-success: #237A57;
+  --color-warning: #A66B1F;
+  --color-error: #B7443E;
+  --font-heading: Georgia, serif;
+  --font-body: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-scale: 1;
+  --radius-button: 2px;
+  --radius-card: 4px;
+  --radius-input: 2px;
+  --shadow-card: 0 8px 24px rgba(22, 32, 29, 0.08);
+  --container-width: 1360px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: calc(16px * var(--font-scale));
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+img { display: block; max-width: 100%; }
+a { text-decoration: none; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+
+.container-shell {
+  width: min(calc(100% - 32px), var(--container-width));
+  margin-inline: auto;
+}
+.heading { font-family: var(--font-heading); font-weight: 400; }
+.eyebrow { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.surface { background: var(--color-surface); border: 1px solid var(--color-border); }
+.admin-surface {
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+.admin-surface .heading {
+  font-weight: 800;
+  line-height: 1.08;
+}
+.admin-surface .eyebrow {
+  letter-spacing: 0.12em;
+}
+.admin-surface [data-ui="card"] {
+  box-shadow: var(--shadow-card);
+}
+.admin-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
+
+@media (min-width: 768px) {
+  .container-shell { width: min(calc(100% - 64px), var(--container-width)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
