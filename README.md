@@ -32,6 +32,11 @@ npm run build
 npm run visual
 ```
 
+## Render deployment
+
+Deploy as a Static Site with `npm ci && npm run build` and publish `dist`. Client-side routes
+require a rewrite from `/*` to `/index.html`; the repository `render.yaml` includes this rule.
+
 The default **Timeless & Classic** storefront theme uses emerald, muted gold, warm white,
 charcoal, sage, navy, terracotta, and warm-grey tokens. Admin users can switch between six
 storefront presets or edit every semantic colour under `/admin/theme`; publishing updates
